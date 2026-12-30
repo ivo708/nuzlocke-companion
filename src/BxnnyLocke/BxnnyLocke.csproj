@@ -57,8 +57,8 @@
   </ItemGroup>
   
   <ItemGroup>
-	  <Compile Update="VistaLogros.cs" />
-	  <Compile Update="VistaLogros.Designer.cs">
+	  <Compile Update="Views\VistaLogros.cs" />
+	  <Compile Update="Views\VistaLogros.Designer.cs">
 		<DependentUpon>VistaLogros.cs</DependentUpon>
 	  </Compile>
 	</ItemGroup>
@@ -76,7 +76,7 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <Compile Update="VistaGuarderia.cs">
+    <Compile Update="Views\VistaGuarderia.cs">
       <SubType>UserControl</SubType>
     </Compile>
   </ItemGroup>

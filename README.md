@@ -25,9 +25,18 @@ Emulator (C++) ──writes──► save file + points file ◄──reads/edit
 
 The app decrypts the save, loads it with `PKHeX.Core` (`SAV7USUM`), applies the change (items, Pokémon, flags), re-encrypts it and writes it back while the emulator is closed.
 
+## Project layout
+
+| Folder | Contents |
+| --- | --- |
+| `src/BxnnyLocke/Views` | One WinForms view per screen (gacha, shop, achievements, roulette, day care, Wonder Trade, viewer...) |
+| `src/BxnnyLocke/Controls` | Custom controls and the layered gacha animation canvas |
+| `src/BxnnyLocke/Services` | Config, database, rewards, gacha pools, updater, logging, theming |
+| `src/BxnnyLocke/Resources` | Sprites, gacha pools, shop items and achievement definitions |
+
 ## Configuration
 
-Copy `appsettings.example.json` to `appsettings.json` and fill in the database and update server. The file is git-ignored; if present at build time it is embedded into the executable, and a copy next to the `.exe` overrides it. With an empty `UpdateUrl` the updater is disabled.
+In `src/BxnnyLocke/`, copy `appsettings.example.json` to `appsettings.json` and fill in the database and update server. The file is git-ignored; if present at build time it is embedded into the executable, and a copy next to the `.exe` overrides it. With an empty `UpdateUrl` the updater is disabled.
 
 ## Building
 
