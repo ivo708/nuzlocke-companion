@@ -1,0 +1,250 @@
+[
+{
+	"titulo": "primera_prueba",
+	"descripcion": "Completa la primera prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 1
+},
+{
+	"titulo": "segunda_prueba",
+	"descripcion": "Completa la segunda prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 2
+},
+{
+	"titulo": "tercera_prueba",
+	"descripcion": "Completa la tercera prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 3
+},
+{
+	"titulo": "cuarta_prueba",
+	"descripcion": "Completa la cuarta prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 4
+},
+{
+	"titulo": "quinta_prueba",
+	"descripcion": "Completa la quinta prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 5
+},
+{
+	"titulo": "sexta_prueba",
+	"descripcion": "Completa la sexta prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 6
+},
+{
+	"titulo": "septima_prueba",
+	"descripcion": "Completa la séptima prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 7
+},
+{
+	"titulo": "octava_prueba",
+	"descripcion": "Completa la octava prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 8
+},
+{
+	"titulo": "novena_prueba",
+	"descripcion": "Completa la novena prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 9
+},
+{
+	"titulo": "decima_prueba",
+	"descripcion": "Completa la décima prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 10
+},
+{
+	"titulo": "undecima_prueba",
+	"descripcion": "Completa la undécima prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 11
+},
+{
+	"titulo": "duodecima_prueba",
+	"descripcion": "Completa la duodécima prueba del recorrido insular.",
+	"total_necesitado": 1,
+	"puntos": 100,
+	"desbloqueo": "medalla",
+	"medalla": 12
+},
+{
+	"titulo": "alto_mando",
+	"descripcion": "Derrota al alto mando y proclamate campeón.",
+	"total_necesitado": 1,
+	"puntos": 300,
+	"desbloqueo": "altomando",
+	"altomando": 1
+},
+{
+	"titulo": "alto_mando_rematch",
+	"descripcion": "Derrota al alto mando de nuevo.",
+	"total_necesitado": 2,
+	"puntos": 300,
+	"desbloqueo": "altomando",
+	"altomando": 2
+},
+{
+	"titulo": "roto_lotos",
+	"descripcion": "Usa la rotombola 25 veces.",
+	"total_necesitado": 25,
+	"puntos": 125,
+	"desbloqueo": "stats",
+	"stats": [[70,25]]
+},
+{
+	"titulo": "25_pegatinas",
+	"descripcion": "Encuentra 25 pegatinas escondidas por toda la región.",
+	"total_necesitado": 25,
+	"puntos": 75,
+	"desbloqueo": "stats",
+	"stats": [[72,25]]
+},
+{
+	"titulo": "50_pegatinas",
+	"descripcion": "Encuentra 50 pegatinas escondidas por toda la región.",
+	"total_necesitado": 50,
+	"puntos": 125,
+	"desbloqueo": "stats",
+	"stats": [[72,50]]
+},
+{
+	"titulo": "100_pegatinas",
+	"descripcion": "Encuentra 100 pegatinas escondidas por toda la región.",
+	"total_necesitado": 100,
+	"puntos": 200,
+	"desbloqueo": "stats",
+	"stats": [[72,100]]
+},
+{
+	"titulo": "huir_batallas",
+	"descripcion": "Una retirada a tiempo es una victoria.",
+	"total_necesitado": 200,
+	"puntos": 130,
+	"desbloqueo": "stats",
+	"stats": [[46,200]]
+},
+{
+	"titulo": "peluqueria",
+	"descripcion": "Cambia tu estilo 5 veces.",
+	"total_necesitado": 5,
+	"puntos": 100,
+	"desbloqueo": "stats",
+	"stats": [[31,5]]
+},
+{
+	"titulo": "movs_supereficaces",
+	"descripcion": "Realiza 200 movimientos supereficaces.",
+	"total_necesitado": 200,
+	"puntos": 150,
+	"desbloqueo": "stats",
+	"stats": [[29,200]]
+},
+{
+	"titulo": "pokefinder_5",
+	"descripcion": "Profesional de Pokemon Snap.",
+	"total_necesitado": 3,
+	"puntos": 200,
+	"desbloqueo": "pokefinder",
+	"pokefinder": 3
+},
+{
+	"titulo": "lucha_700_veces",
+	"descripcion": "Libra 500 batallas Pokemon.",
+	"total_necesitado": 500,
+	"puntos": 150,
+	"desbloqueo": "stats",
+	"stats": [[3,500]]
+},
+{
+	"titulo": "lucha_200_trainers",
+	"descripcion": "Lucha contra 200 entrenadores.",
+	"total_necesitado": 200,
+	"puntos": 100,
+	"desbloqueo": "stats",
+	"stats": [[5,200]]
+},
+{
+	"titulo": "n_pasos",
+	"descripcion": "Da 10k pasos.",
+	"total_necesitado": 10000,
+	"puntos": 50,
+	"desbloqueo": "stats",
+	"stats": [[0,10000]]
+},
+{
+	"titulo": "distancia_wormhole",
+	"descripcion": "Viaja 1500 años luz en el ultraespacio.",
+	"total_necesitado": 1500,
+	"puntos": 150,
+	"desbloqueo": "stats",
+	"stats": [[197, 1500]]
+},
+{
+	"titulo": "movs_z_usados",
+	"descripcion": "Usa 100 veces un movimiento Z.",
+	"total_necesitado": 100,
+	"puntos": 100,
+	"desbloqueo": "stats",
+	"stats": [[41,100]]
+},
+{
+	"titulo": "shinies_encontrados",
+	"descripcion": "Encuentra 1 shiny.",
+	"total_necesitado": 1,
+	"puntos": 120,
+	"desbloqueo": "stats",
+	"stats": [[127,1]]
+},
+{
+	"titulo": "usa_combate",
+	"descripcion": "Averigua que pasa si tu Pokemon se queda sin opciones.",
+	"total_necesitado": 1,
+	"puntos": 50,
+	"desbloqueo": "stats",
+	"stats": [[103,1]]
+},
+{
+	"titulo": "duerme_en_camas",
+	"descripcion": "Comprueba la calidad de los colchones de tus conocidos.",
+	"total_necesitado": 8,
+	"puntos": 100,
+	"desbloqueo": "stats_as_flags",
+	"stats": [[145,1],[146,1],[147,1],[148,1],[149,1],[150,1],[151,1],[152,1]]
+},
+{
+	"titulo": "mantine_surf_75k",
+	"descripcion": "Conviertete en el mejor surfero de mantine en todo Alola",
+	"total_necesitado": 80000,
+	"puntos": 150,
+	"desbloqueo": "surfscores",
+	"surfscores": 80000
+}
+]

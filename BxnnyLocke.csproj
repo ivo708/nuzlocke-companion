@@ -1,0 +1,91 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+	<UseWindowsForms>true</UseWindowsForms>
+	<EnableWindowsFormsAnalyzers>true</EnableWindowsFormsAnalyzers>
+	<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	<PublishSingleFile>true</PublishSingleFile>
+	<SelfContained>true</SelfContained>
+	<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+	<IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+	<PublishTrimmed>false</PublishTrimmed>
+	<ApplicationManifest>app.manifest</ApplicationManifest>
+	<ApplicationIcon>Resources\bxnnyicon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="appsettings.json" />
+    <None Remove="Resources\base.pk7" />
+    <None Remove="Resources\gachaPools\pool_1.txt" />
+    <None Remove="Resources\gachaPools\pool_2.txt" />
+    <None Remove="Resources\gachaPools\pool_3.txt" />
+    <None Remove="Resources\gachaPools\pool_4.txt" />
+    <None Remove="Resources\gachaPools\pool_5.txt" />
+    <None Remove="Resources\gachaPools\pool_6.txt" />
+    <None Remove="Resources\logros\logros.json" />
+    <None Remove="Resources\pokemonHabNat\habilidades.txt" />
+    <None Remove="Resources\pokemonHabNat\naturalezas.txt" />
+    <None Remove="Resources\pokemonHabNat\texto_habilidades.txt" />
+    <None Remove="Resources\shd.pk7" />
+    <None Remove="Resources\tienda\items.json" />
+    <None Remove="Resources\tienda\nombres_items.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\bxnnyicon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="appsettings.json" Condition="Exists('appsettings.json')" />
+    <EmbeddedResource Include="Resources\base.pk7" />
+    <EmbeddedResource Include="Resources\gachaPools\pool_1.txt" />
+    <EmbeddedResource Include="Resources\gachaPools\pool_2.txt" />
+    <EmbeddedResource Include="Resources\gachaPools\pool_3.txt" />
+    <EmbeddedResource Include="Resources\gachaPools\pool_4.txt" />
+    <EmbeddedResource Include="Resources\gachaPools\pool_5.txt" />
+    <EmbeddedResource Include="Resources\gachaPools\pool_6.txt" />
+    <EmbeddedResource Include="Resources\logros\logros.json" />
+    <EmbeddedResource Include="Resources\pokemonHabNat\habilidades.txt" />
+    <EmbeddedResource Include="Resources\pokemonHabNat\naturalezas.txt" />
+    <EmbeddedResource Include="Resources\shd.pk7" />
+    <EmbeddedResource Include="Resources\tienda\items.json" />
+    <EmbeddedResource Include="Resources\tienda\nombres_items.txt" />
+  </ItemGroup>
+  
+  <ItemGroup>
+	  <Compile Update="VistaLogros.cs" />
+	  <Compile Update="VistaLogros.Designer.cs">
+		<DependentUpon>VistaLogros.cs</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="9.5.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="PKHeX.Core" Version="25.11.7" />
+    <PackageReference Include="SkiaSharp.Views.WindowsForms" Version="4.150.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="VistaGuarderia.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
